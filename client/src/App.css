@@ -1,0 +1,763 @@
+
+/* =================================
+   LEAVEEASE - MIDNIGHT VIOLET THEME
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #f1edff;
+  background:
+    radial-gradient(ellipse at 15% 15%, rgba(126, 58, 242, 0.22), transparent 40%),
+    radial-gradient(ellipse at 85% 80%, rgba(91, 45, 180, 0.20), transparent 42%),
+    linear-gradient(135deg, #100b20, #17102b 55%, #0e0a1b);
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: rgba(22, 14, 42, 0.75);
+  border-bottom: 1px solid rgba(167, 119, 255, 0.15);
+  backdrop-filter: blur(15px);
+}
+
+.navbar h2 {
+  color: #c4a5ff;
+  font-size: 24px;
+}
+
+.navbar span {
+  color: #b8a9d5;
+  font-size: 14px;
+}
+
+/* Login Page */
+
+.login-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  padding: 45px 8%;
+}
+
+.welcome-section {
+  max-width: 440px;
+  flex-shrink: 1;
+}
+
+.welcome-section h1 {
+  font-size: 42px;
+  line-height: 1.25;
+  margin-bottom: 20px;
+  color: #e4d7ff;
+  white-space: normal;
+}
+
+.welcome-section p {
+  color: #b7a9d0;
+  line-height: 1.8;
+  font-size: 16px;
+  max-width: 400px;
+  white-space: normal;
+}
+
+.login-card {
+  width: 390px;
+  background: rgba(35, 24, 59, 0.92);
+  padding: 38px;
+  border-radius: 18px;
+  border: 1px solid rgba(174, 130, 255, 0.2);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35);
+}
+
+.login-card h2 {
+  color: #eee5ff;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.login-card > p {
+  color: #b7a9d0;
+  margin-bottom: 25px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.login-card label {
+  display: block;
+  margin: 17px 0 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #d9c9f7;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #49366b;
+  border-radius: 8px;
+  background: #1b1330;
+  color: white;
+  outline: none;
+  font-size: 14px;
+}
+
+.login-card input:focus {
+  border-color: #a879ff;
+  box-shadow: 0 0 0 3px rgba(168, 121, 255, 0.15);
+}
+
+.signin-button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 25px;
+  background: linear-gradient(135deg, #8b5cf6, #6936ce);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.signin-button:hover {
+  background: linear-gradient(135deg, #a47aff, #7c4be0);
+  box-shadow: 0 0 20px rgba(139, 92, 246, 0.35);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0;
+  color: #9d8bbd;
+  font-size: 12px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #49366b;
+}
+
+.google-button {
+  width: 100%;
+  padding: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  background: #261b3e;
+  color: #eee5ff;
+  border: 1px solid #49366b;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.google-button:hover {
+  background: #33224f;
+  border-color: #9870df;
+}
+
+.google-icon {
+  font-size: 19px;
+  font-weight: bold;
+  color: #4285f4;
+}
+
+.login-card .register-text {
+  margin-top: 24px;
+  margin-bottom: 0;
+  text-align: center;
+  font-size: 13px;
+  color: #b7a9d0;
+}
+
+.register-text a {
+  color: #bd9aff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.footer {
+  text-align: center;
+  padding: 18px;
+  color: #8f80a9;
+  font-size: 12px;
+}
+
+/* =================================
+   EMPLOYEE DASHBOARD DESIGN
+================================= */
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  border: none;
+}
+
+.dashboard {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background:
+    radial-gradient(ellipse at 15% 10%, rgba(126, 58, 242, 0.18), transparent 40%),
+    radial-gradient(ellipse at 85% 85%, rgba(91, 45, 180, 0.16), transparent 42%),
+    linear-gradient(135deg, #100b20, #17102b 55%, #0e0a1b);
+}
+
+/* Dashboard Navbar */
+
+.dashboard .navbar {
+  background: rgba(24, 15, 45, 0.88);
+  border: none !important;
+  border-bottom: 1px solid rgba(167, 119, 255, 0.18) !important;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.18);
+  backdrop-filter: blur(18px);
+  padding: 22px 8%;
+}
+
+.dashboard .navbar h2 {
+  color: #c4a5ff;
+}
+
+.dashboard .navbar span {
+  color: #b8a9d5;
+}
+
+.dashboard .navbar button {
+  background: linear-gradient(135deg, #8b5cf6, #6936ce);
+  color: white;
+  border: none !important;
+  outline: none;
+  padding: 11px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.dashboard .navbar button:hover {
+  background: linear-gradient(135deg, #a47aff, #7c4be0);
+  transform: translateY(-2px);
+  box-shadow: 0 0 18px rgba(139, 92, 246, 0.3);
+}
+
+/* Dashboard Main Content */
+
+.dashboard-content {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 50px 30px;
+}
+
+.dashboard-content > h1 {
+  color: #eee5ff;
+  font-size: 34px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+.dashboard-content > p {
+  color: #b5a6ce;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 38px;
+}
+
+/* Leave Balance Cards */
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.dashboard-card {
+  background: linear-gradient(145deg, rgba(47, 32, 77, 0.95), rgba(31, 21, 53, 0.95));
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+  border: 1px solid rgba(174, 130, 255, 0.16) !important;
+  outline: none !important;
+  transition: 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.dashboard-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #a78bfa, #7c3aed);
+}
+
+.dashboard-card:nth-child(2)::before {
+  background: linear-gradient(90deg, #c084fc, #9333ea);
+}
+
+.dashboard-card:nth-child(3)::before {
+  background: linear-gradient(90deg, #818cf8, #6366f1);
+}
+
+.dashboard-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 35px rgba(125, 75, 220, 0.2);
+  border-color: rgba(174, 130, 255, 0.35) !important;
+}
+
+.dashboard-card h3 {
+  color: #c3b2e5;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.dashboard-card p {
+  color: #eee5ff;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+/* Leave Sections */
+
+.leave-section {
+  width: 100%;
+  max-width: 750px;
+  margin: 30px auto;
+  background: linear-gradient(145deg, rgba(42, 29, 68, 0.96), rgba(29, 20, 49, 0.96));
+  padding: 30px;
+  border-radius: 16px;
+  border: 1px solid rgba(174, 130, 255, 0.15) !important;
+  outline: none !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.leave-section h2 {
+  color: #e4d7ff;
+  font-size: 21px;
+  margin-bottom: 14px;
+}
+
+.leave-section p {
+  color: #b5a6ce;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.leave-section h2,
+.leave-section > p {
+  text-align: center;
+}
+
+/* Dashboard Buttons */
+
+.apply-leave-button {
+  background: linear-gradient(135deg, #8b5cf6, #6936ce);
+  color: white;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 5px 18px rgba(139, 92, 246, 0.22);
+  transition: 0.3s ease;
+}
+
+.apply-leave-button:hover {
+  background: linear-gradient(135deg, #a47aff, #7c4be0);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(139, 92, 246, 0.35);
+}
+
+/* Remove unwanted dashboard outlines */
+
+.dashboard,
+.dashboard * {
+  outline-color: transparent;
+}
+
+.dashboard button:focus {
+  outline: none;
+}
+
+/* =================================
+   LEAVE FORM STYLING
+================================= */
+
+.leave-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 600px;
+  gap: 10px;
+  margin: 25px auto 0;
+}
+
+.leave-form label {
+  color: #d6c6f5;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.leave-form input,
+.leave-form select,
+.leave-form textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #49366b;
+  border-radius: 9px;
+  background: #1b1330;
+  color: #f1edff;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.leave-form input:focus,
+.leave-form select:focus,
+.leave-form textarea:focus {
+  border-color: #a879ff;
+  box-shadow: 0 0 0 3px rgba(168, 121, 255, 0.15);
+  background: #211638;
+}
+
+.leave-form textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.leave-form input[readonly] {
+  background: #281a43;
+  font-weight: 600;
+  color: #c4a5ff;
+}
+
+.leave-form button {
+  display: block;
+  margin: 20px auto 0;
+  padding: 14px;
+  background: linear-gradient(135deg, #8b5cf6, #6936ce);
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.leave-form button:hover {
+  background: linear-gradient(135deg, #a47aff, #7c4be0);
+  box-shadow: 0 0 18px rgba(139, 92, 246, 0.3);
+}
+
+.leave-form button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+/* Date Picker */
+
+.leave-form input[type="date"] {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  padding: 12px 15px;
+  background-color: #1b1330;
+  color: #f1edff;
+  border: 1px solid #49366b;
+  border-radius: 9px;
+  cursor: pointer;
+  color-scheme: dark;
+}
+
+.leave-form input[type="date"]::-webkit-calendar-picker-indicator {
+  display: block;
+  opacity: 1;
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+  filter: invert(1);
+}
+
+/* Success and Error Messages */
+
+.success-message {
+  color: #86efac !important;
+  background: rgba(22, 163, 74, 0.14);
+  border: 1px solid rgba(74, 222, 128, 0.25);
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.error-message {
+  color: #fca5a5 !important;
+  background: rgba(220, 38, 38, 0.14);
+  border: 1px solid rgba(248, 113, 113, 0.25);
+  padding: 12px;
+  border-radius: 8px;
+}
+
+/* =================================
+   LEAVE HISTORY STYLING
+================================= */
+
+.leave-history {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 22px;
+}
+
+.leave-history-item {
+  background: #211735;
+  border: 1px solid #49366b;
+  border-left: 4px solid #9b72f2;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.leave-history-item h3 {
+  color: #c4a5ff;
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.leave-history-item p {
+  color: #b5a6ce;
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.leave-history-item strong {
+  color: #d6c6f5;
+}
+
+/* =================================
+   ADMIN LEAVE ACTION BUTTONS
+================================= */
+
+.admin-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.admin-actions button {
+  flex: 1;
+  min-width: 110px;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #8b5cf6, #6936ce);
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(139, 92, 246, 0.2);
+  transition: 0.3s ease;
+}
+
+.admin-actions button:hover {
+  background: linear-gradient(135deg, #a47aff, #7c4be0);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(139, 92, 246, 0.3);
+}
+
+/* =================================
+   NOTIFICATIONS
+================================= */
+
+.notification-card {
+  background: #211735;
+  border: 1px solid #49366b;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 18px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.18);
+}
+
+.notification-card h3 {
+  color: #eee5ff;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.notification-card p {
+  color: #b5a6ce;
+  margin-bottom: 10px;
+}
+
+.notification-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.notification-status.approved {
+  background: rgba(22, 163, 74, 0.18);
+  color: #86efac;
+}
+
+.notification-status.rejected {
+  background: rgba(220, 38, 38, 0.18);
+  color: #fca5a5;
+}
+
+/* Read and Unread Notifications */
+
+.notification-card.unread {
+  border-left: 5px solid #a879ff;
+  background: linear-gradient(135deg, #2b1d47, #211735);
+}
+
+.notification-card.read {
+  border-left: 5px solid #625477;
+  background: #1b142c;
+  opacity: 0.85;
+}
+
+.unread-count {
+  margin-top: 15px;
+  font-weight: 600;
+  color: #c4a5ff !important;
+}
+
+.notification-actions {
+  margin-top: 15px;
+}
+
+.notification-actions button {
+  padding: 9px 16px;
+  background: linear-gradient(135deg, #8b5cf6, #6936ce);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.notification-actions button:hover {
+  background: linear-gradient(135deg, #a47aff, #7c4be0);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(139, 92, 246, 0.25);
+}
+
+.read-label {
+  color: #9d8bbd;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+@media (max-width: 750px) {
+  .navbar {
+    padding: 18px 5%;
+  }
+
+  .login-container {
+    flex-direction: column;
+    gap: 30px;
+    padding: 35px 5%;
+  }
+
+  .welcome-section h1 {
+    font-size: 32px;
+  }
+
+  .login-card {
+    width: 100%;
+    max-width: 390px;
+  }
+
+  .dashboard .navbar {
+    padding: 18px 5%;
+  }
+
+  .dashboard-content {
+    padding: 35px 5%;
+  }
+
+  .dashboard-content > h1 {
+    font-size: 27px;
+  }
+
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .dashboard-card {
+    padding: 25px;
+  }
+
+  .leave-section {
+    padding: 23px;
+  }
+
+  .leave-form {
+    max-width: 100%;
+  }
+
+  .leave-history-item {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 500px) {
+  .admin-actions {
+    flex-direction: column;
+  }
+
+  .admin-actions button {
+    width: 100%;
+  }
+}
